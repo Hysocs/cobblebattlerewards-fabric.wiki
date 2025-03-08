@@ -1,5 +1,5 @@
-# BlanketCobbleBattleRewards
-
+# CobbleBattleRewards
+# Slightly Outdated(Please refer to the comment section in the config.json)
 A Minecraft mod that adds customizable rewards for winning battles and capturing Pokémon in Cobblemon.
 
 ## Features
